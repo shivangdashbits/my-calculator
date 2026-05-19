@@ -8,27 +8,30 @@ function App() {
 
   function plus(e) {
     e.preventDefault();
-    setResult((prev) => prev + Number(inputRef.current.value));
+    const inputVal = inputRef.current.value;
+    setResult((prev) => prev + Number(inputVal));
   }
 
   function minus(e) {
     e.preventDefault();
-    setResult((prev) => prev - Number(inputRef.current.value));
+    const inputVal = inputRef.current.value;
+    setResult((prev) => prev - Number(inputVal));
   }
 
   function times(e) {
     e.preventDefault();
-    setResult((prev) => prev * Number(inputRef.current.value));
+    const inputVal = inputRef.current.value;
+    setResult((prev) => prev * Number(inputVal));
   }
 
   function divide(e) {
     e.preventDefault();
-    const val = Number(inputRef.current.value);
-    if (val === 0) {
+    const inputVal = Number(inputRef.current.value);
+    if (inputVal === 0) {
       alert("Cannot divide by zero!");
       return;
     }
-    setResult((prev) => prev / val);
+    setResult((prev) => prev / inputVal);
   }
 
   function resetInput(e) {
